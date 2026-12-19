@@ -1,0 +1,13 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Documents scannés et résultats : souvent protégés par le droit d'auteur
+*.pdf
+output/
+*_keywords.txt
+*_keywords.json
+
+# Éditeur
+.idea/
